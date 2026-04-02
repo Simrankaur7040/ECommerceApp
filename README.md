@@ -91,11 +91,11 @@ ECommerceApp/
 | Role | Username | Password |
 |------|----------|----------|
 | Admin | admin | admin123 |
-| Customer | rahul | test123 |
+| Customer | simran | test123 |
 
 ---
 
-## 🎯 Java Concepts Used (For Interview)
+## 🎯 Java Concepts Used
 
 ### OOP Pillars:
 - **Encapsulation** — Private fields + getters/setters in all Model classes
@@ -117,29 +117,6 @@ ECommerceApp/
 - **Design Patterns** — Singleton (DBConnection), DAO pattern, MVC architecture
 - **Swing** — JFrame, JTable, JTabbedPane, JOptionPane, Event listeners
 - **SQL** — JOIN queries, ENUM types, Foreign keys, AUTO_INCREMENT
-
----
-
-## 📝 Interview Questions You Can Answer:
-
-1. **"Explain your project architecture"**
-   → MVC pattern: Model (data classes), DAO (database), UI (Swing screens)
-
-2. **"How do you connect to the database?"**
-   → JDBC with Singleton pattern — Class.forName, DriverManager, PreparedStatement
-
-3. **"How does checkout work?"**
-   → Uses database TRANSACTION — creates order, adds items, updates stock, clears cart. If any step fails, everything rolls back.
-
-4. **"How do you handle security?"**
-   → PreparedStatement prevents SQL injection. Role-based access (Admin/Customer). Password validation.
-
-5. **"What OOP concepts did you use?"**
-   → All 4 pillars: Encapsulation (model classes), Inheritance (JFrame), Polymorphism (toString override), Abstraction (DAO pattern)
-
-6. **"What design patterns did you use?"**
-   → Singleton (DBConnection), DAO (data access), MVC (model-view-controller)
-
 ---
 
 ## 📌 Future Enhancements (mention in interview):
